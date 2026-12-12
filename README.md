@@ -102,19 +102,16 @@ Kept is a native Android app written in Kotlin. The source code is not published
 
 ---
 
-## Distribution & Licensing
-
-Kept is published as a managed application via **AltTab Technologies LLC** on **Google Play**, using **Google Play Billing** for secure license validation, a one-time lifetime upgrade and an optional subscription.
-
----
-
 ## Get Kept
 
-* **[Get Kept on Google Play](https://play.google.com/store/apps/details?id=com.alttabtechnologies.kept)** *(Official Release)*
+* **[Get Kept on Google Play](https://play.google.com/store/apps/details?id=com.alttabtechnologies.kept)**
+* Website: [alttabtech.com/kept](https://alttabtech.com/kept)
 * Support: [support@alttabtech.com](mailto:support@alttabtech.com)
+
+Kept is published by **AltTab Technologies LLC** on Google Play, with Pro licensing through **Google Play Billing**.
 
 ---
 
-*Google Play and the Google Play logo are trademarks of Google LLC. Kept is not affiliated with or endorsed by Google.*
-
 *Developed by [AltTab Technologies LLC](https://alttabtech.com)*
+
+*Google Play and the Google Play logo are trademarks of Google LLC. Kept is not affiliated with or endorsed by Google.*
