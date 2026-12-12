@@ -11,9 +11,11 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.alttabtechnologies.kept">
-    <img src="https://img.shields.io/badge/Google-Play-blue?style=for-the-badge&logo=googleplay" alt="Get it on Google Play"/>
+    <img src="badges/google-play-badge.svg" height="55" alt="Get Kept on Google Play"/>
   </a>
-  &nbsp;
+</p>
+
+<p align="center">
   <a href="https://developer.android.com/">
     <img src="https://img.shields.io/badge/Platform-Android%2011%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform"/>
   </a>
@@ -113,6 +115,6 @@ Kept is published as a managed application via **AltTab Technologies LLC** on **
 
 ---
 
-*Google Play is a trademark of Google LLC. Kept is not affiliated with or endorsed by Google.*
+*Google Play and the Google Play logo are trademarks of Google LLC. Kept is not affiliated with or endorsed by Google.*
 
 *Developed by [AltTab Technologies LLC](https://alttabtech.com)*
